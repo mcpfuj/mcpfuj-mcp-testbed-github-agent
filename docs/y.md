@@ -1,3 +1,1 @@
-# Y Documentation
-
-This is a stub for Y documentation.
+The GitHub MCP Agent is adapted from the upstream `awesome-llm-apps/mcp_ai_agents/github_mcp_agent` to fit a testbed environment. It features a hosted GitHub MCP server behind the Obot gateway, with OAuth 2.1/PKCE for secure access, and uses `langgraph.prebuilt.create_react_agent` for runtime. The setup involves installing dependencies, configuring environment variables, and running the agent via CLI or Streamlit UI for testing access-control rules.
