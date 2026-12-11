@@ -1,1 +1,1 @@
-# Placeholder for B
+Section B: how to contribute.
