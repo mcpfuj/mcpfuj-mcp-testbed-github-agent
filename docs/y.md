@@ -1,1 +1,3 @@
-The GitHub MCP Agent is adapted from the `awesome-llm-apps/mcp_ai_agents/github_mcp_agent` to fit a testbed environment. It features a GitHub MCP server hosted behind the Obot gateway, with a wide toolset surface for access-control evaluation. The setup involves installing dependencies, registering the server, and configuring environment variables for OAuth flow.
+# GitHub MCP Agent
+
+This repository is a testbed for the GitHub MCP Agent, adapted from the upstream repository. It features a modified setup for local hosting behind the Obot gateway, with a focus on evaluating access-control and anomaly-detection rules.
